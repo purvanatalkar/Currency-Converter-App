@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F7FC"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Global Currency Matrix"
+        android:textColor="#0F2C59"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:layout_gravity="center_horizontal" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="From"
+                android:textColor="#777777"
+                android:textSize="12sp" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp">
+                <EditText
+                    android:id="@+id/etFromAmount"
+                    android:layout_width="200dp"
+                    android:layout_height="wrap_content"
+                    android:text="1.00"
+                    android:inputType="numberDecimal"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="#000000"
+                    android:background="@android:color/transparent"/>
+                <Spinner
+                    android:id="@+id/spinnerFrom"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"/>
+            </RelativeLayout>
+
+            <ImageView
+                android:id="@+id/btnSwap"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:padding="6dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_popup_sync"
+                android:contentDescription="Swap Currencies"
+                app:tint="#0F2C59" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="To"
+                android:textColor="#777777"
+                android:textSize="12sp" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp">
+                <TextView
+                    android:id="@+id/tvToCalculated"
+                    android:layout_width="200dp"
+                    android:layout_height="wrap_content"
+                    android:text="0.00"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="#0F2C59"/>
+                <Spinner
+                    android:id="@+id/spinnerTo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"/>
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/tvMidMarketIndicator"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Synchronizing cloud market network matrix..."
+                android:textColor="#999999"
+                android:textSize="11sp"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Live Market Rates Matrix (Base: USD)"
+        android:textColor="#333333"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Indian Rupee (INR)" android:textStyle="bold"/><TextView android:id="@+id/matrixInr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="₹ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Euro (EUR)" android:textStyle="bold"/><TextView android:id="@+id/matrixEur" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="€ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="UAE Dirham (AED)" android:textStyle="bold"/><TextView android:id="@+id/matrixAed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="د.إ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Japanese Yen (JPY)" android:textStyle="bold"/><TextView android:id="@+id/matrixJpy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="¥ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="British Pound (GBP)" android:textStyle="bold"/><TextView android:id="@+id/matrixGbp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="£ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chinese Yuan (CNY)" android:textStyle="bold"/><TextView android:id="@+id/matrixCny" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="¥ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Australian Dollar (AUD)" android:textStyle="bold"/><TextView android:id="@+id/matrixAud" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="A$ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Canadian Dollar (CAD)" android:textStyle="bold"/><TextView android:id="@+id/matrixCad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="C$ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Swiss Franc (CHF)" android:textStyle="bold"/><TextView android:id="@+id/matrixChf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="CHF 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Saudi Riyal (SAR)" android:textStyle="bold"/><TextView android:id="@+id/matrixSar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="ر.स 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Singapore Dollar (SGD)" android:textStyle="bold"/><TextView android:id="@+id/matrixSgd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="S$ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="New Zealand Dollar (NZD)" android:textStyle="bold"/><TextView android:id="@+id/matrixNzd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="NZ$ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="South African Rand (ZAR)" android:textStyle="bold"/><TextView android:id="@+id/matrixZar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="R 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="10dp" android:layout_marginBottom="6dp"><RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Brazilian Real (BRL)" android:textStyle="bold"/><TextView android:id="@+id/matrixBrl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:text="R$ 0.00" android:textColor="#4CAF50" android:textStyle="bold"/></RelativeLayout></androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

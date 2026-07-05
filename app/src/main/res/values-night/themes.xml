@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme for Dark Mode -->
+    <style name="Theme.CurrencyConverterApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Dark Mode Background & Component Tint Colors -->
+        <item name="colorPrimary">#bb86fc</item>
+        <item name="colorPrimaryVariant">#3700b3</item>
+        <item name="colorOnPrimary">#000000</item>
+    </style>
+
+    <!-- Professional Native Splash System Style for Dark Mode -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- Sleek Dark window color behind the icon -->
+        <item name="windowSplashScreenBackground">#121212</item>
+        <!-- The custom splash icon from drawable -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
+        <!-- Sets the post-splash main app theme structure -->
+        <item name="postSplashScreenTheme">@style/Theme.CurrencyConverterApp</item>
+    </style>
+
+</resources>
